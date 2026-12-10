@@ -1,0 +1,7 @@
+# How to report a security problem with the Badger staff app (badger.wildmongoo.com).
+# The app is built and run for Wild Mongoo by Assay House (Kamb Trading (Pty) Ltd).
+# Please email the details privately and do not test against the live app.
+Contact: mailto:hello@assayhouse.co.za
+Expires: 2027-11-30T22:00:00.000Z
+Preferred-Languages: en
+Canonical: https://badger.wildmongoo.com/.well-known/security.txt
